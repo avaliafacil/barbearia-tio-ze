@@ -1,0 +1,15 @@
+# HORARIOS OCUPADOS - Barbearia do Tio Ze
+#
+# COMO USAR: escreva uma linha para cada horario que ja esta agendado.
+# Formato: ANO-MES-DIA HORA
+#
+# Exemplos (apague o # para ativar a linha):
+# 2026-12-04 16:00
+# 2026-12-05 09:00
+# 2026-12-05 10:00
+#
+# Dica: os horarios de segunda a sexta sao 15:00, 16:00 e 17:00.
+# No sabado: 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00 e 16:00.
+# Domingos a barbearia esta fechada.
+#
+# Depois de editar, clique em Commit changes. Em 1 minuto o site atualiza.
